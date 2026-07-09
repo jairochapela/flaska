@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS notas (
+    codigo CHAR(42) PRIMARY KEY,
+    titulo VARCHAR(200) NOT NULL,
+    texto TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT NOW() 
+);
