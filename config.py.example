@@ -1,0 +1,9 @@
+APP_BASE_URL="http://blablabla/"
+
+SECRET_KEY="xxxxxx"
+
+DB_HOST="localhost"
+DB_PORT=5432
+DB_USER="johndoe"
+DB_PASSWORD="yyyyyyy"
+DB_NAME="secretnotes"
