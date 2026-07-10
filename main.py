@@ -3,6 +3,7 @@ import secrets
 from flask import Flask, abort, render_template, request
 
 from model import Nota
+from config import APP_BASE_URL
 
 app = Flask(__name__)
 
@@ -19,7 +20,7 @@ def nueva_nota():
     codigo = secrets.token_urlsafe(30)
     nota = Nota(codigo=codigo, titulo=titulo, texto=contenido, created_at=None)
     nota.save()
-    return render_template('enlace.html', nota=nota)
+    return render_template('enlace.html', nota=nota, base_url=APP_BASE_URL)
 
 @app.get("/<codigo>")
 def acceder_nota(codigo):
