@@ -6,12 +6,18 @@
     <title>Contenido de la nota</title>
 </head>
 <body>
-    <h1>Titulo de la nota</h1>
+    <h1>{{nota.titulo}}</h1>
+    {% if revelar %}      
     <p>
-        Contenido de la nota.
+        {{nota.texto}}
     </p>
-
     <hr>
     <p><em>Esta nota se autodestruirá.</em></p>
+    {% else %}
+    <p>Para ver esta nota, haga click en el botón "Ver nota"</p>
+    <form action="" method="post">
+        <input type="submit" value="Ver nota">
+    </form>
+    {% endif %}
 </body>
 </html>
